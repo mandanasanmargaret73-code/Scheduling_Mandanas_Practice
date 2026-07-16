@@ -1,0 +1,76 @@
+
+GIT WORKFLOW
+
+1. Create or clone a repository
+   - git init
+   - git clone
+
+2. Check repository status
+   - git status
+
+3. Add files
+   - git add filename
+   - git add .
+
+4. Commit changes
+   - git commit -m "Meaningful description"
+
+5. View commit history
+   - git log
+
+6. Create branches
+   - git branch branch_name
+
+7. Switch branches
+   - git checkout branch_name
+
+8. Merge branches
+   - git merge branch_name
+
+9. Push repository
+   - git push origin main
+
+10. Pull latest changes
+   - git pull origin main
+
+
+-----------------------------------
+
+GIT ADD
+
+git add tells Git to stage files before creating a commit.
+
+Example:
+
+git add git_answer_a.txt
+
+or
+
+git add .
+
+-----------------------------------
+
+GIT COMMIT
+
+git commit saves the staged changes into the repository history.
+
+Example:
+
+git commit -m "Added Git workflow documentation"
+
+A good commit message should clearly describe what was changed.
+
+-----------------------------------
+
+BEST PRACTICES IN USING GIT
+
+1. Commit often.
+2. Write meaningful commit messages.
+3. Create branches for every new feature.
+4. Keep the main branch stable.
+5. Pull before pushing.
+6. Resolve merge conflicts carefully.
+7. Never commit unnecessary files.
+8. Review changes using git diff before committing.
+9. Use descriptive branch names.
+10. Push your work regularly to GitHub.
