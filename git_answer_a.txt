@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 QUESTION:
 
 Share your best practice in using Git.
@@ -6,6 +7,9 @@ ANSWER:
 
 My best practice in using Git is to create separate branches for every feature or task, write clear and meaningful commit messages, commit changes regularly, review changes before committing, and always test the project before merging into the main branch. This helps maintain a clean project history and reduces merge conflicts.
 
+=======
+This content was updated in the WORKFLOW branch.
+>>>>>>> workflow
 GIT WORKFLOW
 
 1. Create or clone a repository
